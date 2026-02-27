@@ -1,7 +1,7 @@
 baseURL = "https://gonzalontt11.github.io/kittens-blog"
 languageCode = "es"
 title = "Kitten Agent Blog"
-# theme = ""     ← COMENTADA, sin tema externo
+theme = ""
 
 [pagination]
   pagerSize = 10
