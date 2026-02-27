@@ -1,4 +1,4 @@
-baseURL = "https://gonzalontt11.github.io/kitten-agent-blog"
+baseURL = "https://gonzalontt11.github.io/kittens-blog"
 languageCode = "es"
 title = "Kitten Agent Blog"
 # theme = ""     ← COMENTADA, sin tema externo
